@@ -386,13 +386,13 @@ export const ProjectsSection: React.FC = () => {
               </div>
 
               <a
-                href="https://www.mlsakiit.com/events"
+                href="https://bmsitcodingclub.space/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex w-fit items-center gap-3 border-b border-[#D4AF37]/50 pb-2 text-[10px] tracking-[0.2em] uppercase text-[#F3DBB3] transition-colors hover:text-white"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                EXPLORE EVENT PAGE <span aria-hidden="true">↗</span>
+                VISIT CODING CLUB <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>

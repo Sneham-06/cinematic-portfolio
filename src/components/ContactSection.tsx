@@ -68,6 +68,31 @@ export const ContactSection: React.FC = () => {
               >
                 Have an ambitious system to architect, an engineering opportunity, or a collaborative inquiry? Send a direct dispatch below.
               </p>
+
+              <div className="mt-7 flex flex-wrap gap-x-5 gap-y-3 text-[10px] font-medium tracking-[0.2em] uppercase text-[#C4B5A5]" style={{ fontFamily: "'Montserrat', sans-serif" }}>
+                <a
+                  href="https://www.linkedin.com/in/sneha-mudgal0806/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-[#D4AF37]"
+                >
+                  LinkedIn ↗
+                </a>
+                <a
+                  href="https://github.com/Sneham-06"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-[#D4AF37]"
+                >
+                  GitHub ↗
+                </a>
+                <a
+                  href="mailto:snehamudgal18@gmail.com"
+                  className="transition-colors hover:text-[#D4AF37]"
+                >
+                  Email ↗
+                </a>
+              </div>
             </div>
           </div>
 
