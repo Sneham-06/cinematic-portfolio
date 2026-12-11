@@ -35,6 +35,14 @@ const bentoCategories = [
     stat: '1200+ SOLVED',
     colSpan: 'lg:col-span-7',
   },
+  {
+    title: 'BLOCKCHAIN & WEB3',
+    badge: 'DECENTRALIZED SYSTEMS',
+    items: ['Solidity', 'Ethereum Sepolia', 'Ethers.js v6', 'Smart Contracts', 'Keccak-256'],
+    description: 'Working with decentralized applications, Ethereum smart contracts, on-chain transaction verification, and blockchain-backed workflows.',
+    stat: '',
+    colSpan: 'lg:col-span-6 lg:col-start-4',
+  },
 ];
 
 const peopleCapabilities = [
@@ -180,9 +188,11 @@ export const SkillsSection: React.FC = () => {
                 <span className="text-[10px] font-mono tracking-[0.25em] uppercase text-[#D4AF37] group-hover:text-[#F3DBB3] transition-colors">
                   {block.badge}
                 </span>
-                <span className="text-[10px] font-mono px-2.5 py-0.5 border border-[#8C6D4F]/40 text-[#C4B5A5] bg-[#17130F] group-hover:border-[#D4AF37]/50 group-hover:text-white transition-all">
-                  {block.stat}
-                </span>
+                {block.stat && (
+                  <span className="text-[10px] font-mono px-2.5 py-0.5 border border-[#8C6D4F]/40 text-[#C4B5A5] bg-[#17130F] group-hover:border-[#D4AF37]/50 group-hover:text-white transition-all">
+                    {block.stat}
+                  </span>
+                )}
               </div>
 
               {/* Title */}
