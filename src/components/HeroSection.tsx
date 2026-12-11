@@ -28,9 +28,11 @@ const fadeUpVariants: Variants = {
 };
 
 const navItems = [
+  { name: 'HOME', href: '#home' },
   { name: 'ABOUT', href: '#about' },
-  { name: 'PROJECTS', href: '#work' },
-  { name: 'SKILLS', href: '#skills' },
+  { name: 'SELECTED WORK', href: '#work' },
+  { name: 'LEADERSHIP & EXECUTION', href: '#leadership' },
+  { name: 'CAPABILITIES', href: '#skills' },
   { name: 'EXPERIENCE', href: '#experience' },
   { name: 'CONTACT', href: '#contact' },
 ];
@@ -48,7 +50,7 @@ export const HeroSection: React.FC = () => {
   }, []);
 
   return (
-    <section className="relative w-screen h-screen overflow-hidden bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black cursor-none">
+    <section id="home" className="relative w-screen h-screen overflow-hidden bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black cursor-none">
       {/* ================= 1. MINIMAL CUSTOM CURSOR ================= */}
       {cursorPos.x >= 0 && (
         <motion.div
@@ -110,7 +112,7 @@ export const HeroSection: React.FC = () => {
       <div className="relative z-10 flex flex-col justify-between h-full w-full px-6 sm:px-12 lg:px-16 pt-6 pb-8 pointer-events-none">
         
         {/* Navigation Bar */}
-        <header className="relative flex items-center justify-between w-full pointer-events-auto">
+        <header className="relative flex flex-wrap items-center justify-between w-full gap-y-4 pointer-events-auto">
           <a
             href="#"
             onMouseEnter={() => setIsHovered(true)}
@@ -123,7 +125,7 @@ export const HeroSection: React.FC = () => {
 
           {/* Navigation Links */}
           <nav
-            className="hidden md:flex items-center space-x-8 lg:space-x-10 text-[11px] tracking-[0.28em] font-light uppercase text-[#C4B5A5] absolute left-1/2 -translate-x-1/2"
+            className="order-3 flex w-full items-center justify-start gap-x-5 overflow-x-auto whitespace-nowrap pb-1 text-[9px] tracking-[0.14em] font-light uppercase text-[#C4B5A5] sm:justify-center sm:gap-x-6 sm:text-[10px] lg:gap-x-7 lg:text-[11px] lg:tracking-[0.18em]"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
             {navItems.map((item) => (
@@ -205,7 +207,7 @@ export const HeroSection: React.FC = () => {
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
               <p>
-                Exploring the intersection of technology, people and real-world impact.
+                Technology, product thinking and execution.
               </p>
             </motion.div>
 

@@ -37,6 +37,37 @@ const bentoCategories = [
   },
 ];
 
+const peopleCapabilities = [
+  {
+    title: 'PRODUCT & BUSINESS ANALYSIS',
+    badge: 'THINK CLEARLY',
+    items: [
+      'Requirements Mapping',
+      'Workflow Analysis',
+      'Process Documentation',
+      'User Journey Mapping',
+      'Problem Solving',
+      'Stakeholder Communication',
+      'Prioritization',
+    ],
+    description: 'Turning goals and user needs into clear workflows, requirements and practical next steps.',
+  },
+  {
+    title: 'LEADERSHIP & OPERATIONS',
+    badge: 'MAKE IT HAPPEN',
+    items: [
+      'Team Coordination',
+      'Campaign Planning',
+      'Event Promotion',
+      'Content Planning',
+      'Scheduling',
+      'Public Speaking',
+      'Event Logistics',
+    ],
+    description: 'Bringing people, content and timelines together to deliver well-run campaigns and events.',
+  },
+];
+
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
   visible: {
@@ -87,7 +118,7 @@ export const SkillsSection: React.FC = () => {
             className="text-[11px] font-medium tracking-[0.35em] uppercase text-[#D4AF37]"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            03 / TECH MATRIX
+            04 / CAPABILITIES
           </span>
           <div className="w-20 h-px bg-linear-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
         </motion.div>
@@ -105,13 +136,20 @@ export const SkillsSection: React.FC = () => {
             style={{ fontFamily: "'Bebas Neue', sans-serif" }}
           >
             <span className="block text-transparent bg-clip-text bg-linear-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
-              ARCHITECTURAL MASTERY.
+              CAPABILITIES.
             </span>
             <span className="block text-transparent bg-clip-text bg-linear-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
-              PRECISION APPLIED.
+              BUILDING AND LEADING.
             </span>
           </h2>
         </motion.div>
+
+        <p
+          className="mb-5 text-[10px] tracking-[0.25em] uppercase text-[#D4AF37]"
+          style={{ fontFamily: "'Montserrat', sans-serif" }}
+        >
+          Technical capabilities
+        </p>
 
         {/* Bento Grid */}
         <motion.div
@@ -178,6 +216,58 @@ export const SkillsSection: React.FC = () => {
             </motion.div>
           ))}
         </motion.div>
+
+        <div className="mt-14">
+          <p
+            className="mb-5 text-[10px] tracking-[0.25em] uppercase text-[#D4AF37]"
+            style={{ fontFamily: "'Montserrat', sans-serif" }}
+          >
+            Product, business &amp; people
+          </p>
+          <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: '-60px' }}
+            className="grid grid-cols-1 gap-6 lg:grid-cols-2"
+          >
+            {peopleCapabilities.map((block) => (
+              <motion.article
+                key={block.title}
+                variants={cardVariants}
+                className="group relative overflow-hidden border border-[#8C6D4F]/35 bg-[#100D0B]/85 p-8 transition-colors duration-300 hover:border-[#D4AF37]/70 sm:p-9"
+              >
+                <div className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-[#D4AF37]/50 to-transparent" />
+                <span className="text-[10px] font-mono tracking-[0.25em] uppercase text-[#D4AF37]">
+                  {block.badge}
+                </span>
+                <h3
+                  className="mt-4 text-3xl text-white sm:text-4xl"
+                  style={{ fontFamily: "'Bebas Neue', sans-serif" }}
+                >
+                  {block.title}
+                </h3>
+                <p
+                  className="mt-3 max-w-xl text-xs leading-6 text-[#A8988B]"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  {block.description}
+                </p>
+                <div className="mt-6 flex flex-wrap gap-2 border-t border-[#8C6D4F]/20 pt-5">
+                  {block.items.map((skill) => (
+                    <span
+                      key={skill}
+                      className="border border-[#8C6D4F]/35 bg-[#171310] px-3 py-2 text-[9px] tracking-[0.12em] uppercase text-[#E8D7C5]"
+                      style={{ fontFamily: "'Montserrat', sans-serif" }}
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </motion.article>
+            ))}
+          </motion.div>
+        </div>
 
       </div>
     </section>

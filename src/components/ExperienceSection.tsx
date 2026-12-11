@@ -14,9 +14,9 @@ const journey: RouteStop[] = [
   {
     id: '01',
     year: '2026 MILESTONE',
-    title: 'NIRMAAN HACKATHON ORGANIZER',
-    organization: 'NATIONAL-LEVEL 25-HOUR HACKATHON',
-    description: 'Organized Nirmaan, a national-level 25-hour hackathon, and welcomed judges from Rolls-Royce and Walmart.',
+    title: 'MARKETING TEAM LEAD & ANCHOR',
+    organization: 'NIRMAAN 2026 · CODING CLUB, BMSIT',
+    description: 'Part of the core organising team for a national-level 24-hour hackathon; led campaign promotions through Coding Club, BMSIT and served as an anchor.',
   },
   {
     id: '02',
@@ -95,7 +95,7 @@ export const ExperienceSection: React.FC = () => {
             className="text-[11px] font-medium tracking-[0.35em] uppercase text-[#D4AF37]"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            04 / EXPERIENCE
+            05 / EXPERIENCE
           </span>
           <div className="w-20 h-px bg-linear-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
         </motion.div>

@@ -165,7 +165,7 @@ export const ProjectsSection: React.FC = () => {
             className="text-[11px] font-medium tracking-[0.35em] uppercase text-[#D4AF37]"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            02 / FEATURED WORK
+            02 / SELECTED WORK
           </span>
           <div className="w-20 h-px bg-linear-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
         </motion.div>
@@ -312,6 +312,91 @@ export const ProjectsSection: React.FC = () => {
             </ScrollStackItem>
           ))}
         </ScrollStack>
+
+        <motion.article
+          initial={{ opacity: 0, y: 28 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.8 }}
+          className="relative mt-20 overflow-hidden border border-[#8C6D4F]/45 bg-[#0E0C0A] p-7 sm:p-10 lg:p-14"
+        >
+          <div className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-[#D4AF37]/80 to-transparent" />
+          <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#D4AF37]/5 blur-[100px]" />
+
+          <div className="relative grid gap-10 lg:grid-cols-12 lg:gap-14">
+            <div className="lg:col-span-7">
+              <span className="text-[10px] font-mono tracking-[0.25em] uppercase text-[#D4AF37]">
+                FIELD NOTE / NON-TECHNICAL CASE STUDY
+              </span>
+              <h3
+                className="mt-5 text-5xl leading-[0.9] tracking-tight text-white sm:text-6xl lg:text-7xl"
+                style={{ fontFamily: "'Bebas Neue', sans-serif" }}
+              >
+                NIRMAAN 2026
+                <span className="mt-2 block text-transparent bg-clip-text bg-linear-to-r from-[#F7E7C4] via-[#C99E5D] to-[#8C6D4F]">
+                  CAMPAIGN IN MOTION.
+                </span>
+              </h3>
+              <p
+                className="mt-6 max-w-2xl text-sm font-light leading-7 text-[#BDB0A4]"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                Promoting a national-level 24-hour hackathon through coordinated content, social media creatives, reels, announcements and team activities.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-2">
+                {['CAMPAIGN PLANNING', 'TEAM COORDINATION', 'EVENT PROMOTION', 'AUDIENCE GROWTH', 'COMMUNICATION'].map((topic) => (
+                  <span
+                    key={topic}
+                    className="border border-[#8C6D4F]/40 bg-[#16120E] px-3 py-2 text-[9px] tracking-[0.15em] text-[#E8D7C5]"
+                  >
+                    {topic}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="flex flex-col justify-between gap-8 border-t border-[#8C6D4F]/25 pt-7 lg:col-span-5 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
+              <div>
+                <span className="text-[10px] font-mono tracking-[0.22em] uppercase text-[#8C6D4F]">
+                  ROLE / CODING CLUB, BMSIT
+                </span>
+                <p
+                  className="mt-3 text-xl leading-relaxed text-[#F3DBB3]"
+                  style={{ fontFamily: "'Cormorant Garamond', serif" }}
+                >
+                  Core Organising Team · Anchor · Marketing Team Lead
+                </p>
+                <p
+                  className="mt-3 text-xs leading-6 text-[#A8988B]"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  Led promotional execution with the club’s marketing and social media teams.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-2 gap-4 border-t border-[#8C6D4F]/25 pt-5">
+                <div>
+                  <span className="block text-3xl text-[#F7E7C4]" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>~400</span>
+                  <span className="text-[9px] tracking-[0.14em] uppercase text-[#A8988B]">new followers during campaign</span>
+                </div>
+                <div>
+                  <span className="block text-3xl text-[#D4AF37]" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>1,500+</span>
+                  <span className="text-[9px] tracking-[0.14em] uppercase text-[#A8988B]">club Instagram followers</span>
+                </div>
+              </div>
+
+              <a
+                href="https://www.mlsakiit.com/events"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-fit items-center gap-3 border-b border-[#D4AF37]/50 pb-2 text-[10px] tracking-[0.2em] uppercase text-[#F3DBB3] transition-colors hover:text-white"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                EXPLORE EVENT PAGE <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </motion.article>
 
       </div>
     </section>
