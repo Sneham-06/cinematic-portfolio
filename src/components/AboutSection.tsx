@@ -141,7 +141,11 @@ export const AboutSection: React.FC = () => {
                 I enjoy building projects, exploring emerging technologies, and solving real-world problems.
               </p>
               <p>
-                Beyond technology, I’m interested in Product Management, Business Operations, and Innovation.
+                <span className="block text-[10px] font-medium tracking-[0.22em] uppercase text-[#F3DBB3]">
+                  AREAS OF INTEREST
+                </span>
+                Exploring event and product management, with an interest in organizing meaningful experiences and shaping products around people's needs.
+                {" "}I’m also interested in Business Operations and Innovation.
               </p>
               <p>
                 I love collaborating with people, taking initiative, and turning ideas into meaningful outcomes.
@@ -191,7 +195,7 @@ export const AboutSection: React.FC = () => {
                   2x Winner
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  Hackathons & Events
+                  Hackathon Achievements · Dec 2025
                 </span>
               </div>
 
