@@ -15,97 +15,128 @@ interface Project {
 const projects: Project[] = [
   {
     number: '01',
-    title: 'PolicyGuard AI',
-    category: 'AI / LEGAL-TECH PLATFORM',
+    title: 'OrganChain',
+    category: 'BLOCKCHAIN / MEDTECH PLATFORM',
     description:
-      'AI-powered platform engineered for automated privacy policy analysis and legal contract auditing across web, desktop, and mobile. Implements NLP extraction, real-time risk alert detection, and generative risk score intelligence.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
+      'Decentralized medical platform for hospital transplant coordinators, combining AI organ compatibility matching, Ethereum allocation ledgers, real-time IoT cold-chain telemetry, and HIPAA/GDPR-focused privacy controls.',
+    githubUrl: 'https://github.com/Sneham-06/Organchain',
     tech: [
-      'React.js',
-      'React Native',
-      'Electron.js',
+      'Next.js 14',
+      'React 18',
+      'TypeScript',
       'Node.js',
       'Express.js',
-      'MongoDB Atlas',
-      'OpenAI API',
-      'Prompt Eng',
-      'NLP',
-      'Docker',
+      'Solidity',
+      'Ethereum Sepolia',
+      'Ethers.js',
+      'Supabase',
+      'PostgreSQL',
       'JWT',
     ],
     metrics: [
-      { label: 'PLATFORMS', value: 'Web, Mobile, Desktop' },
-      { label: 'ENGINE', value: 'OpenAI NLP / GPT' },
-      { label: 'PIPELINE', value: 'Automated Scoring' },
+      { label: 'MATCHING', value: 'AI Compatibility Engine' },
+      { label: 'LEDGER', value: 'Ethereum Sepolia' },
+      { label: 'TRACKING', value: 'Live IoT Cold-Chain' },
     ],
   },
   {
     number: '02',
-    title: 'Software Release Risk Heatmap',
-    category: 'MACHINE LEARNING / DEV PLATFORM',
+    title: 'AyurTrace',
+    category: 'AI / BLOCKCHAIN BOTANICAL SUPPLY CHAIN',
     description:
-      'Full-stack predictive release management platform utilizing Machine Learning. Implements a trained Random Forest classifier to categorize release stability from Low to Critical risk, rendered over a live interactive team heatmap.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
+      'AyurTrace is a blockchain-backed botanical authentication platform that verifies medicinal herbs from farm origin to consumer, using AI vision classification, geofencing, anti-cloning fingerprinting, and compliance-grade traceability controls.',
+    githubUrl: 'https://github.com/Sneham-06/AyurTrace.git',
     tech: [
-      'React.js',
+      'Next.js 14',
       'TypeScript',
-      'Python',
-      'FastAPI',
-      'scikit-learn',
-      'PostgreSQL',
       'Tailwind CSS',
-      'REST APIs',
-      'JWT',
+      'FastAPI',
+      'Python 3.11',
+      'SQLite',
+      'Solidity',
+      'Web3.py',
+      'Gemini 1.5 Flash',
+      'Pillow',
     ],
     metrics: [
-      { label: 'MODEL', value: 'Random Forest' },
-      { label: 'ACCURACY', value: 'High Precision' },
-      { label: 'DASHBOARD', value: 'Live Risk Heatmap' },
+      { label: 'AI', value: 'Vision + GeoCheck' },
+      { label: 'BLOCKCHAIN', value: 'Immutable Ledger' },
+      { label: 'VERIFY', value: 'SHA-256 Fingerprint' },
     ],
   },
   {
     number: '03',
-    title: 'Multi-Tenant SaaS Platform',
-    category: 'CLOUD / DISTRIBUTED SYSTEM',
+    title: 'AstraConvoy',
+    category: 'AI / DEFENCE & THREAT INTELLIGENCE',
     description:
-      'Enterprise-grade multi-tenant platform built for unified management of teams, projects, and execution lifecycles. Architected with strict tenant data isolation, granular Role-Based Access Control (RBAC), and containerized deployments.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
+      'AstraConvoy is a high-precision military logistics platform. It leverages rule-based AI to optimize convoy routes, predict multi-factor threats, and manage mission-critical deployments with zero-latency emergency response.',
+    githubUrl: 'https://github.com/Sneham-06/Astroconvoyy.git',
     tech: [
-      'Node.js',
-      'Express.js',
-      'PostgreSQL',
-      'React',
+      'Next.js 15',
+      'TypeScript',
+      'Flask',
+      'Python',
+      'SQLite',
+      'OpenAI API',
+      'NLP',
+      'Haversine Routing',
       'Docker',
       'JWT',
-      'RBAC',
-      'REST APIs',
     ],
     metrics: [
-      { label: 'ARCHITECTURE', value: 'Multi-Tenant' },
-      { label: 'SECURITY', value: 'RBAC Isolation' },
-      { label: 'CONTAINERS', value: 'Docker Compose' },
+      { label: 'PLATFORMS', value: 'Web Application' },
+      { label: 'ENGINE', value: 'OpenAI NLP / GPT' },
+      { label: 'PIPELINE', value: 'Auto-SOS & Reroute' },
     ],
   },
   {
     number: '04',
-    title: 'Payment Gateway with Hosted Checkout',
-    category: 'FINTECH / PAYMENT SYSTEMS',
+    title: 'MPLAD Anomaly & Fraud Detection',
+    category: 'AI / FRAUD DETECTION PLATFORM',
     description:
-      'End-to-end hosted payment gateway infrastructure supporting seamless merchant order generation, multi-currency processing, and secure consumer checkout via UPI and Cards with webhook transaction verification.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
+      'Prototype for SIH26102 — AI-based anomaly and fraud detection in the MPLAD scheme. It ingests public project data, flags suspicious entries using rule-based logic plus an Isolation Forest model, and surfaces explainable risk insights for auditors.',
+    githubUrl: 'https://github.com/Deepthit-23/SIH_THE_ACE.git',
     tech: [
-      'Node.js',
-      'Spring Boot',
-      'PostgreSQL',
-      'React',
-      'Docker',
-      'REST APIs',
-      'UPI / Card Integrations',
+      'Python 3.11',
+      'FastAPI',
+      'SQLAlchemy',
+      'PostgreSQL 16',
+      'scikit-learn',
+      'React 18',
+      'Tailwind CSS',
+      'Recharts',
+      'Docker Compose',
+      'JWT',
     ],
     metrics: [
-      { label: 'PROTOCOLS', value: 'UPI & Cards' },
-      { label: 'BACKEND', value: 'Spring Boot + Node' },
-      { label: 'DATABASE', value: 'ACID PostgreSQL' },
+      { label: 'MODEL', value: 'Isolation Forest' },
+      { label: 'SCORE', value: 'Rule + ML Hybrid' },
+      { label: 'AUDIT', value: 'Hash-Chain Verification' },
+    ],
+  },
+  {
+    number: '05',
+    title: 'FarmConnect',
+    category: 'FULL STACK / AGRICULTURE NETWORK',
+    description:
+      'FarmConnect is a full-stack web application that connects farmers and consumers directly, enabling product browsing, transaction tracking, market access, and regional language support for Indian users.',
+    githubUrl: 'https://github.com/Sneham-06/farmconnect.git',
+    tech: [
+      'React + Vite',
+      'React Router',
+      'Tailwind CSS',
+      'i18next',
+      'Node.js',
+      'Express.js',
+      'MongoDB Atlas',
+      'JWT',
+      'Mongoose',
+      'Render',
+    ],
+    metrics: [
+      { label: 'ROLES', value: 'Farmer / Consumer' },
+      { label: 'LANGUAGE', value: 'EN / HI / KN / TE' },
+      { label: 'DEPLOYMENT', value: 'Render + MongoDB' },
     ],
   },
 ];
@@ -117,10 +148,10 @@ export const ProjectsSection: React.FC = () => {
       className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black pt-20 pb-32 px-6 sm:px-12 lg:px-20"
     >
       {/* Studio Ambient Glows */}
-      <div className="absolute top-1/4 left-1/3 w-[36rem] h-[36rem] bg-[#D4AF37]/5 rounded-full blur-[180px] pointer-events-none" />
-      <div className="absolute bottom-1/4 right-1/4 w-[30rem] h-[30rem] bg-[#8C6D4F]/5 rounded-full blur-[170px] pointer-events-none" />
+      <div className="absolute top-1/4 left-1/3 w-xl h-144 bg-[#D4AF37]/5 rounded-full blur-[180px] pointer-events-none" />
+      <div className="absolute bottom-1/4 right-1/4 w-120 h-120 bg-[#8C6D4F]/5 rounded-full blur-[170px] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto w-full relative z-10">
+      <div className="relative z-10 w-full mx-auto max-w-7xl">
         
         {/* Eyebrow Header */}
         <motion.div
@@ -128,7 +159,7 @@ export const ProjectsSection: React.FC = () => {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="flex items-center space-x-4 mb-5"
+          className="flex items-center mb-5 space-x-4"
         >
           <span
             className="text-[11px] font-medium tracking-[0.35em] uppercase text-[#D4AF37]"
@@ -136,7 +167,7 @@ export const ProjectsSection: React.FC = () => {
           >
             02 / FEATURED WORK
           </span>
-          <div className="w-20 h-[1px] bg-gradient-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
+          <div className="w-20 h-px bg-linear-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
         </motion.div>
 
         {/* Section Headline */}
@@ -145,16 +176,16 @@ export const ProjectsSection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-          className="flex flex-col md:flex-row md:items-end justify-between mb-16"
+          className="flex flex-col justify-between mb-16 md:flex-row md:items-end"
         >
           <h2
             className="text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] tracking-tight uppercase leading-[0.85] select-none"
             style={{ fontFamily: "'Bebas Neue', sans-serif" }}
           >
-            <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
+            <span className="block text-transparent bg-clip-text bg-linear-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
               SELECTED WORKS.
             </span>
-            <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
+            <span className="block text-transparent bg-clip-text bg-linear-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
               ENGINEERED VALUE.
             </span>
           </h2>
@@ -183,7 +214,7 @@ export const ProjectsSection: React.FC = () => {
               <div className="relative w-full rounded-2xl border border-[#8C6D4F]/50 bg-[#0E0C0A] p-8 sm:p-12 shadow-[0_25px_70px_rgba(0,0,0,0.98)] group overflow-hidden transition-colors duration-500 hover:border-[#D4AF37]">
                 
                 {/* Top Gold Border Light Flare */}
-                <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#D4AF37]/80 to-transparent" />
+                <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#D4AF37]/80 to-transparent" />
 
                 {/* Corner Minimal L-Brackets */}
                 <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-[#D4AF37]/60 group-hover:border-[#D4AF37] transition-colors" />
@@ -200,12 +231,12 @@ export const ProjectsSection: React.FC = () => {
                 </span>
 
                 {/* Content Grid */}
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start relative z-10">
+                <div className="relative z-10 grid items-start grid-cols-1 gap-8 lg:grid-cols-12">
                   
                   {/* Left Column (7 Cols) */}
-                  <div className="lg:col-span-7 flex flex-col justify-between">
+                  <div className="flex flex-col justify-between lg:col-span-7">
                     <div>
-                      <div className="flex items-center space-x-3 mb-4">
+                      <div className="flex items-center mb-4 space-x-3">
                         <span className="text-xs font-mono font-bold text-[#D4AF37]">
                           {project.number} //
                         </span>

@@ -13,38 +13,52 @@ interface RouteStop {
 const journey: RouteStop[] = [
   {
     id: '01',
-    year: 'MAY - JUN 2026',
-    title: 'FULL STACK & MOBILE INTERN',
-    organization: 'TECHNICAL HUB PVT LTD',
-    description: 'Engineered cross-platform mobile and responsive web applications utilizing React Native and modern full-stack workflows.',
+    year: '2026 MILESTONE',
+    title: 'NIRMAAN HACKATHON ORGANIZER',
+    organization: 'NATIONAL-LEVEL 25-HOUR HACKATHON',
+    description: 'Organized Nirmaan, a national-level 25-hour hackathon, and welcomed judges from Rolls-Royce and Walmart.',
   },
   {
     id: '02',
-    year: '2026 MILESTONE',
-    title: 'TOP 100 NATIONAL TEAM',
-    organization: 'MYNTRA WEFORSHE HACKERRAMP',
-    description: 'Ranked among the Top 100 nationwide teams while maintaining Department Topper status (9.07 CGPA) in Data Science.',
+    year: '2026',
+    title: 'VOLUNTEER & TEAM LEAD',
+    organization: 'PAN IIT · 1M1B WORKPLACE EXPERIENCE',
+    description: 'Volunteered with Pan IIT and served as team lead for the 1M1B Workplace Experience.',
   },
   {
     id: '03',
-    year: 'MAY - JUN 2025',
-    title: 'FULL STACK TRAINEE',
-    organization: 'TECHNICAL HUB PVT LTD',
-    description: 'Trained in modern full-stack architecture, developing and deploying end-to-end interactive responsive web platforms.',
+    year: 'DECEMBER 2025',
+    title: '2 HACKATHON WINS',
+    organization: 'HACKATHON ACHIEVEMENTS',
+    description: 'Won two hackathons in December 2025, turning ideas into impactful solutions through teamwork and innovation.',
   },
   {
     id: '04',
-    year: '2023 - 2027',
-    title: 'B.TECH IN DATA SCIENCE',
-    organization: 'ADITYA COLLEGE OF ENGINEERING',
-    description: 'Specializing in Machine Learning and System Design. Solved 1200+ algorithm challenges across LeetCode, CodeChef, and GeeksforGeeks.',
+    year: 'ONGOING',
+    title: 'EVENT & PRODUCT MANAGEMENT',
+    organization: 'AREAS OF INTEREST',
+    description: 'Exploring event management and product management, with an interest in organizing meaningful experiences and shaping products around people’s needs.',
   },
   {
     id: '05',
-    year: '2021 - 2023',
-    title: 'HIGHER SECONDARY (MPC)',
-    organization: 'SRI CHAITANYA JUNIOR COLLEGE',
-    description: 'Completed specialized coursework in Mathematics, Physics, and Chemistry with 90.60% aggregate excellence.',
+    year: '2024 - 2028',
+    title: 'B.TECH IN AI & ML',
+    organization: 'BMS INSTITUTE OF TECHNOLOGY AND MANAGEMENT',
+    description: 'Specializing in Machine Learning, developing SDE skills, and continuously solving problems on LeetCode and HackerEarth.',
+  },
+  {
+    id: '06',
+    year: '2022 - 2024',
+    title: 'HIGHER SECONDARY (PCMC)',
+    organization: 'SIR MV PU COLLEGE',
+    description: 'Completed higher secondary studies with a focus on Mathematics, Physics, Chemistry, and Computer Science. Secured a 10,000 rank in the KCET examination.',
+  },
+  {
+    id: '07',
+    year: '2020 - 2022',
+    title: 'SECONDARY SCHOOL (ICSE)',
+    organization: 'REDDY VEERANA CENTRAL ICSE SCHOOL',
+    description: 'Completed secondary education under the ICSE curriculum.',
   },
 ];
 
@@ -65,7 +79,7 @@ export const ExperienceSection: React.FC = () => {
       className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black pt-4 pb-24 px-6 sm:px-12 lg:px-20 overflow-hidden"
     >
       {/* Subtle Background Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40rem] h-[40rem] bg-[#D4AF37]/[0.03] rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-160 h-160 bg-[#D4AF37]/3 rounded-full blur-[150px] pointer-events-none" />
 
       <div className="max-w-4xl mx-auto w-full relative z-10">
         
@@ -83,7 +97,7 @@ export const ExperienceSection: React.FC = () => {
           >
             04 / EXPERIENCE
           </span>
-          <div className="w-20 h-[1px] bg-gradient-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
+          <div className="w-20 h-px bg-linear-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
         </motion.div>
 
         {/* Section Headline */}
@@ -98,10 +112,10 @@ export const ExperienceSection: React.FC = () => {
             className="text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] tracking-tight uppercase leading-[0.85] select-none"
             style={{ fontFamily: "'Bebas Neue', sans-serif" }}
           >
-            <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
+            <span className="block text-transparent bg-clip-text bg-linear-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
               EXPERIENCE &amp;
             </span>
-            <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
+            <span className="block text-transparent bg-clip-text bg-linear-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
               MILESTONES.
             </span>
           </h2>
@@ -111,12 +125,12 @@ export const ExperienceSection: React.FC = () => {
         <div className="relative w-full">
           
           {/* Background Track */}
-          <div className="absolute left-[19px] md:left-[140px] top-4 bottom-8 w-[1px] bg-[#8C6D4F]/20" />
+          <div className="absolute left-4.75 md:left-35 top-4 bottom-8 w-px bg-[#8C6D4F]/20" />
           
           {/* Animated Gold Track */}
           <motion.div
             style={{ height: lineHeight }}
-            className="absolute left-[19px] md:left-[140px] top-4 w-[2px] bg-gradient-to-b from-[#D4AF37] via-[#C99E5D] to-[#8C6D4F]/10 shadow-[0_0_10px_#D4AF37] origin-top"
+            className="absolute left-4.75 md:left-35 top-4 w-0.5 bg-linear-to-b from-[#D4AF37] via-[#C99E5D] to-[#8C6D4F]/10 shadow-[0_0_10px_#D4AF37] origin-top"
           />
 
           <div className="space-y-12">
@@ -130,14 +144,14 @@ export const ExperienceSection: React.FC = () => {
                 className="relative flex flex-col md:flex-row items-start group"
               >
                 {/* Desktop Year (Left side of track) */}
-                <div className="hidden md:block w-[140px] shrink-0 pr-8 pt-0.5 text-right">
+                <div className="hidden md:block w-35 shrink-0 pr-8 pt-0.5 text-right">
                   <span className="text-[10px] font-mono tracking-[0.2em] text-[#8C6D4F] group-hover:text-[#D4AF37] transition-colors">
                     {stop.year}
                   </span>
                 </div>
 
                 {/* Route Node */}
-                <div className="absolute left-[19px] md:left-[140px] top-1.5 -translate-x-1/2 flex items-center justify-center">
+                <div className="absolute left-4.75 md:left-35 top-1.5 -translate-x-1/2 flex items-center justify-center">
                   <div className="absolute w-6 h-6 rounded-full border border-[#D4AF37]/0 group-hover:border-[#D4AF37]/40 group-hover:scale-150 transition-all duration-700 ease-out" />
                   <div className="w-2.5 h-2.5 rounded-full bg-[#120F0C] border border-[#8C6D4F] group-hover:bg-[#D4AF37] group-hover:border-[#D4AF37] group-hover:shadow-[0_0_12px_#D4AF37] transition-colors duration-300" />
                 </div>

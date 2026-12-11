@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { motion, useMotionValue, useTransform, useSpring } from 'framer-motion';
 import type { Variants } from 'framer-motion';
-import aboutImg from '../assets/about.png';
+import aboutImg from '../assets/about.jpg';
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
@@ -75,15 +75,15 @@ export const AboutSection: React.FC = () => {
       <motion.div 
         animate={{ scale: [1, 1.2, 1], opacity: [0.08, 0.16, 0.08] }}
         transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute top-1/4 left-1/6 w-[32rem] h-[32rem] bg-[#D4AF37] rounded-full blur-[160px] pointer-events-none"
+        className="absolute top-1/4 left-1/6 w-lg h-128 bg-[#D4AF37] rounded-full blur-[160px] pointer-events-none"
       />
       <motion.div 
         animate={{ scale: [1.2, 1, 1.2], opacity: [0.05, 0.12, 0.05] }}
         transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute bottom-1/6 right-1/4 w-[28rem] h-[28rem] bg-[#8C6D4F] rounded-full blur-[170px] pointer-events-none"
+        className="absolute bottom-1/6 right-1/4 w-md h-112 bg-[#8C6D4F] rounded-full blur-[170px] pointer-events-none"
       />
 
-      <div className="max-w-7xl mx-auto w-full relative z-10">
+      <div className="relative z-10 w-full mx-auto max-w-7xl">
         
         {/* Eyebrow Header */}
         <motion.div 
@@ -91,7 +91,7 @@ export const AboutSection: React.FC = () => {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-          className="flex items-center space-x-4 mb-10"
+          className="flex items-center mb-10 space-x-4"
         >
           <span 
             className="text-[11px] font-medium tracking-[0.35em] uppercase text-[#D4AF37]"
@@ -99,11 +99,11 @@ export const AboutSection: React.FC = () => {
           >
             01 / ABOUT ME
           </span>
-          <div className="w-20 h-[1px] bg-gradient-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
+          <div className="w-20 h-px bg-linear-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
         </motion.div>
 
         {/* Main Grid: Content + Portrait */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div className="grid items-center grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           
           {/* ================= LEFT CONTENT (7 COLS) ================= */}
           <motion.div
@@ -111,7 +111,7 @@ export const AboutSection: React.FC = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
-            className="lg:col-span-7 flex flex-col justify-center"
+            className="flex flex-col justify-center lg:col-span-7"
           >
             {/* Cinematic Headline with Glow Flare */}
             <motion.div variants={fadeUpVariants} className="relative mb-6 select-none">
@@ -119,23 +119,37 @@ export const AboutSection: React.FC = () => {
                 className="text-5xl sm:text-6xl md:text-7xl lg:text-[5.4rem] tracking-tight uppercase leading-[0.88]"
                 style={{ fontFamily: "'Bebas Neue', sans-serif" }}
               >
-                <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_10px_rgba(0,0,0,0.85)]">
+                <span className="block text-transparent bg-clip-text bg-linear-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_10px_rgba(0,0,0,0.85)]">
                   I DON'T JUST WRITE CODE.
                 </span>
-                <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.3)]">
+                <span className="block text-transparent bg-clip-text bg-linear-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.3)]">
                   I BUILD WHAT'S NEXT.
                 </span>
               </h2>
             </motion.div>
 
-            {/* Concise Bio Paragraph */}
-            <motion.p
+            {/* Bio Paragraphs */}
+            <motion.div
               variants={fadeUpVariants}
-              className="text-xs sm:text-sm md:text-[14.5px] font-light text-[#B3A497] leading-[1.85] tracking-wide mb-10 max-w-xl"
+              className="text-xs sm:text-sm md:text-[14.5px] font-light text-[#B3A497] leading-[1.85] tracking-wide mb-10 max-w-xl space-y-3"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
-              I'm <span className="text-[#F3DBB3] font-medium">Damisetti Shamya Lohitha</span>, a Full Stack Developer and Data Science student specializing in building scalable web architectures, AI-integrated platforms, and refined digital experiences. With a strong algorithmic foundation and a focus on clean engineering, I turn complex requirements into impactful products.
-            </motion.p>
+              <p>
+                I’m <span className="text-[#F3DBB3] font-medium">Sneha Mudgal</span>, an AI & ML undergraduate passionate about turning ideas into practical solutions.
+              </p>
+              <p>
+                I enjoy building projects, exploring emerging technologies, and solving real-world problems.
+              </p>
+              <p>
+                Beyond technology, I’m interested in Product Management, Business Operations, and Innovation.
+              </p>
+              <p>
+                I love collaborating with people, taking initiative, and turning ideas into meaningful outcomes.
+              </p>
+              <p>
+                My goal is to build technology that creates a positive impact on people and the world around us.
+              </p>
+            </motion.div>
 
             {/* Concise 4-Item Achievement Metrics Grid */}
             <motion.div 
@@ -148,10 +162,10 @@ export const AboutSection: React.FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#F4EBE2] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  1200+
+                  9.15
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  DSA Solved
+                  B.Tech CGPA
                 </span>
               </div>
 
@@ -161,10 +175,10 @@ export const AboutSection: React.FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#D4AF37] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  9.07
+                  15+
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  B.Tech CGPA
+                  Projects Built
                 </span>
               </div>
 
@@ -174,10 +188,10 @@ export const AboutSection: React.FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#F4EBE2] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  40+
+                  2x Winner
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  Industry-Grade Projects
+                  Hackathons & Events
                 </span>
               </div>
 
@@ -187,10 +201,10 @@ export const AboutSection: React.FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#D4AF37] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  Top 100
+                  3+ Roles
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  Myntra Hackerramp
+                  Leadership & Volunteering
                 </span>
               </div>
             </motion.div>
@@ -242,11 +256,11 @@ export const AboutSection: React.FC = () => {
               className="relative p-3.5 border border-[#8C6D4F]/40 rounded-sm bg-[#120F0C]/80 backdrop-blur-xl shadow-[0_25px_70px_rgba(0,0,0,0.95)] cursor-pointer group transition-colors duration-500 hover:border-[#D4AF37]/80"
             >
               {/* Dynamic Laser Border Pulse on Card Perimeter */}
-              <div className="absolute inset-0 rounded-sm pointer-events-none overflow-hidden">
+              <div className="absolute inset-0 overflow-hidden rounded-sm pointer-events-none">
                 <motion.div 
                   animate={{ x: isCardHovered ? ['-100%', '200%'] : '-100%' }}
                   transition={{ duration: 1.8, repeat: Infinity, ease: 'linear' }}
-                  className="w-1/2 h-full bg-gradient-to-r from-transparent via-[#D4AF37]/30 to-transparent skew-x-12"
+                  className="w-1/2 h-full bg-linear-to-r from-transparent via-[#D4AF37]/30 to-transparent skew-x-12"
                 />
               </div>
 
@@ -259,17 +273,17 @@ export const AboutSection: React.FC = () => {
               </div>
 
               {/* Portrait Image Canvas */}
-              <div className="relative overflow-hidden w-full max-w-[390px] aspect-[4/5] bg-black rounded-sm">
+              <div className="relative overflow-hidden w-full max-w-97.5 aspect-4/5 bg-black rounded-sm">
                 {/* Main Portrait */}
                 <img
                   src={aboutImg}
-                  alt="Damisetti Shamya Lohitha"
+                  alt="Sneha Mudgal"
                   className="w-full h-full object-cover object-top filter brightness-[0.94] contrast-[1.06] saturate-[1.02] group-hover:brightness-105 group-hover:contrast-[1.12] transition-all duration-700 ease-out"
                 />
 
                 {/* Mouse-Tracked Holographic Glass Spotlight Sweep */}
                 <motion.div
-                  className="absolute inset-0 pointer-events-none mix-blend-overlay transition-opacity duration-300"
+                  className="absolute inset-0 transition-opacity duration-300 pointer-events-none mix-blend-overlay"
                   style={{
                     background: spotlightBg,
                     opacity: isCardHovered ? 1 : 0,
@@ -277,15 +291,15 @@ export const AboutSection: React.FC = () => {
                 />
 
                 {/* Bottom Film Noir Shadow */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent pointer-events-none" />
+                <div className="absolute inset-0 pointer-events-none bg-linear-to-t from-black/90 via-black/20 to-transparent" />
 
                 {/* Monoline Signature */}
-                <div className="absolute bottom-4 right-4 z-20 select-none">
+                <div className="absolute z-20 select-none bottom-4 right-4">
                   <span 
                     className="text-3xl text-[#F2D8A7] drop-shadow-[0_0_12px_rgba(242,216,167,0.5)] transition-colors duration-300 group-hover:text-white"
                     style={{ fontFamily: "'Herr Von Muellerhoff', cursive" }}
                   >
-                    Lohitha
+                    Sneha Mudgal
                   </span>
                 </div>
               </div>
