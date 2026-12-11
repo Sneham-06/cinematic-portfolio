@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 const campaignStats = [
   { value: '9', label: 'combined team members' },
   { value: '4', label: 'events promoted' },
-  { value: '400+', label: 'new Instagram followers (approx.) during campaign' },
+  { value: '~400', label: 'new Instagram followers during NIRMAAN campaign' },
   { value: '1,500+', label: 'club Instagram followers' },
 ];
 
@@ -12,7 +12,7 @@ const executionHighlights = [
   'Coordinate a combined 9-member team.',
   'Plan promotional activities across four events.',
   'Lead content planning for reels, carousels and event announcements.',
-  'Contribute to NIRMAAN, a national-level 24-hour hackathon campaign.',
+  'Contribute to NIRMAAN, a national-level 25-hour hackathon campaign.',
 ];
 
 export const LeadershipSection: React.FC = () => (
@@ -151,7 +151,7 @@ export const LeadershipSection: React.FC = () => (
           className="text-xs leading-6 text-[#BDB0A4]"
           style={{ fontFamily: "'Montserrat', sans-serif" }}
         >
-          Pan-IIT volunteering <span className="text-[#D4AF37]">/</span> 1M1B Workplace Experience team lead <span className="text-[#D4AF37]">/</span> Event coordination
+          Pan-IIT volunteering <span className="text-[#D4AF37]">/</span> Event coordination
         </p>
       </div>
     </div>

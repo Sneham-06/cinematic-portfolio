@@ -341,7 +341,7 @@ export const ProjectsSection: React.FC = () => {
                 className="mt-6 max-w-2xl text-sm font-light leading-7 text-[#BDB0A4]"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                Promoting a national-level 24-hour hackathon through coordinated content, social media creatives, reels, announcements and team activities.
+                Promoting a national-level 25-hour hackathon through coordinated content, social media creatives, reels, announcements and team activities.
               </p>
               <div className="mt-8 flex flex-wrap gap-2">
                 {['CAMPAIGN PLANNING', 'TEAM COORDINATION', 'EVENT PROMOTION', 'AUDIENCE GROWTH', 'COMMUNICATION'].map((topic) => (
@@ -377,7 +377,7 @@ export const ProjectsSection: React.FC = () => {
               <div className="grid grid-cols-2 gap-4 border-t border-[#8C6D4F]/25 pt-5">
                 <div>
                   <span className="block text-3xl text-[#F7E7C4]" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>~400</span>
-                  <span className="text-[9px] tracking-[0.14em] uppercase text-[#A8988B]">new followers during campaign</span>
+                  <span className="text-[9px] tracking-[0.14em] uppercase text-[#A8988B]">new followers during NIRMAAN campaign</span>
                 </div>
                 <div>
                   <span className="block text-3xl text-[#D4AF37]" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>1,500+</span>
