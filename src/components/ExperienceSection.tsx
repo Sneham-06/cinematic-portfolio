@@ -27,17 +27,17 @@ const journey: RouteStop[] = [
   },
   {
     id: '03',
-    year: '2024 – PRESENT',
-    title: 'PLACEMENT COORDINATOR',
-    organization: 'BMSIT',
-    description: 'Coordinate placement announcements and communicate important placement-related updates to students, ensuring information is shared clearly and on time. Relevant skills: Communication · Student Coordination · Information Coordination · Student Engagement.',
-  },
-  {
-    id: '04',
     year: 'DECEMBER 2025',
     title: '2 HACKATHON WINS',
     organization: 'HACKATHON ACHIEVEMENTS',
     description: 'Won two hackathons in December 2025, turning ideas into impactful solutions through teamwork and innovation.',
+  },
+  {
+    id: '04',
+    year: '2024 – PRESENT',
+    title: 'PLACEMENT COORDINATOR',
+    organization: 'BMSIT',
+    description: 'Coordinate placement announcements and communicate important placement-related updates to students, ensuring information is shared clearly and on time. Relevant skills: Communication · Student Coordination · Information Coordination · Student Engagement.',
   },
   {
     id: '05',
