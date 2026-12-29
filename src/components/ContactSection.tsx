@@ -126,10 +126,10 @@ export const ContactSection: React.FC = () => {
                   ✓
                 </div>
                 <h3 className="text-3xl text-white font-normal uppercase" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>
-                  PACKET DELIVERED
+                  EMAIL CLIENT OPENED
                 </h3>
                 <p className="text-xs text-[#A8988B] font-light" style={{ fontFamily: "'Montserrat', sans-serif" }}>
-                  Transmission registered successfully.
+                  Review and send the prepared email in your email app.
                 </p>
               </div>
             ) : (
