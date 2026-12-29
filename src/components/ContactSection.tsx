@@ -1,21 +1,58 @@
 // src/components/ContactSection.tsx
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import emailjs from '@emailjs/browser';
 
 export const ContactSection: React.FC = () => {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState('');
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setSending(true);
+    setError('');
 
-    const subject = encodeURIComponent(`Portfolio inquiry from ${formData.name}`);
-    const body = encodeURIComponent(
-      `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`,
-    );
+    const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+    const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
-    window.location.href = `mailto:snehamudgal18@gmail.com?subject=${subject}&body=${body}`;
-    setSent(true);
+    if (!serviceId || !templateId || !publicKey) {
+      setError(
+        'EmailJS is not configured. Add VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, and VITE_EMAILJS_PUBLIC_KEY to .env.local.',
+      );
+      setSending(false);
+      return;
+    }
+
+    try {
+      await emailjs.send(
+        serviceId,
+        templateId,
+        {
+          from_name: formData.name,
+          reply_to: formData.email,
+          message: formData.message,
+        },
+        {
+          publicKey,
+        },
+      );
+
+      setSent(true);
+      setFormData({ name: '', email: '', message: '' });
+    } catch (err) {
+      const detail =
+        typeof err === 'object' && err !== null && 'text' in err
+          ? String((err as { text: unknown }).text)
+          : err instanceof Error
+            ? err.message
+            : 'Unknown error';
+      setError(`Transmission failed: ${detail}`);
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -126,10 +163,10 @@ export const ContactSection: React.FC = () => {
                   ✓
                 </div>
                 <h3 className="text-3xl text-white font-normal uppercase" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>
-                  EMAIL CLIENT OPENED
+                  TRANSMISSION COMPLETE
                 </h3>
                 <p className="text-xs text-[#A8988B] font-light" style={{ fontFamily: "'Montserrat', sans-serif" }}>
-                  Review and send the prepared email in your email app.
+                  Your message was sent successfully.
                 </p>
               </div>
             ) : (
@@ -184,11 +221,18 @@ export const ContactSection: React.FC = () => {
 
                 <button
                   type="submit"
+                  disabled={sending}
                   className="w-full py-3.5 border border-[#8C6D4F]/50 bg-[#14100D] hover:border-[#D4AF37] hover:bg-[#1A1510] text-[#E8DFD8] hover:text-[#F7E7C4] text-xs font-medium tracking-[0.25em] uppercase transition-all duration-300 shadow-[0_4px_20px_rgba(0,0,0,0.5)]"
                   style={{ fontFamily: "'Montserrat', sans-serif" }}
                 >
-                  EXECUTE DISPATCH ↗
+                  {sending ? 'TRANSMITTING...' : 'EXECUTE DISPATCH ↗'}
                 </button>
+
+                {error && (
+                  <p className="text-xs text-red-400" role="alert">
+                    {error}
+                  </p>
+                )}
 
               </form>
             )}
